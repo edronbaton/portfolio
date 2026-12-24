@@ -147,6 +147,7 @@
 
   const prefersReduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const formatCount = (value, format) => {
+    if (format === "kapprox") return `~${Math.round(value / 1000)}k`;
     if (format === "kplus") return `${Math.round(value / 1000)}k\u200A+`;
     return `${Math.round(value)}`;
   };
@@ -591,7 +592,7 @@
   const TRANSLATIONS = {
     en: {
       "meta.title": "Kriva Portfolio",
-      "meta.description": "AI Product Builder & Product Engineer. From idea → prototype → payments → production → real users. Telegram bots, SaaS, AI automation and payment systems. ~200k monthly users.",
+      "meta.description": "AI Product Builder & Product Engineer. From idea → prototype → payments → production → real users. Telegram bots, SaaS, AI automation and payment systems. ~150k peak monthly users.",
       "a11y.skip": "Skip to content",
       "a11y.lang": "Switch language",
       "a11y.theme": "Toggle theme",
@@ -617,11 +618,11 @@
       "hero.card.role": "AI Product Builder",
       "hero.card.speech": "AI Product Builder and Product Engineer. AI-native development, payments, automation and shipping — from MVP to production users.",
       "hero.map.country": "Sweden",
-      "traffic.kicker": "Live reach",
-      "traffic.label": "real monthly users",
-      "traffic.note": "Traffic across live products — people who actually open and use them, every month.",
+      "traffic.kicker": "Peak reach",
+      "traffic.label": "peak monthly users",
+      "traffic.note": "Peak across the network — people who actually opened and used the products in a month.",
       "proof.years": "years shipping bots, SaaS & payments",
-      "proof.users": "real monthly users",
+      "proof.users": "peak monthly users",
       "proof.products": "shipped products and cases",
       "proof.web": "landings, SaaS and platforms",
       "case.n01": "Case 01",
@@ -728,7 +729,7 @@
     },
     ru: {
       "meta.title": "Kriva Portfolio",
-      "meta.description": "AI Product Builder и Product Engineer. От идеи → прототип → платежи → прод → реальные пользователи. Telegram-боты, SaaS, AI-автоматизация и платёжные системы. ~200k пользователей в месяц.",
+      "meta.description": "AI Product Builder и Product Engineer. От идеи → прототип → платежи → прод → реальные пользователи. Telegram-боты, SaaS, AI-автоматизация и платёжные системы. ~150k пользователей на пике в месяц.",
       "a11y.skip": "К содержанию",
       "a11y.lang": "Сменить язык",
       "a11y.theme": "Сменить тему",
@@ -754,11 +755,11 @@
       "hero.card.role": "AI Product Builder",
       "hero.card.speech": "AI Product Builder и Product Engineer. AI-native development, платежи, автоматизация и shipping — от MVP до пользователей в проде.",
       "hero.map.country": "Швеция",
-      "traffic.kicker": "Живой охват",
-      "traffic.label": "юзеров / мес",
-      "traffic.note": "Трафик по живым продуктам — люди, которые реально открывают и пользуются ими каждый месяц.",
+      "traffic.kicker": "Пиковый охват",
+      "traffic.label": "юзеров / мес на пике",
+      "traffic.note": "Пик по всей сетке — люди, которые за месяц реально открывали продукты и пользовались ими.",
       "proof.years": "лет ботов, SaaS и платежей",
-      "proof.users": "юзеров / мес",
+      "proof.users": "юзеров / мес на пике",
       "proof.products": "запущенных продуктов и кейсов",
       "proof.web": "лендинги, SaaS и платформы",
       "case.n01": "Кейс 01",
